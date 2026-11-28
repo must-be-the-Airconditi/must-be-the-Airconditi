@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/273767353?v=4" width="120" height="120" alt="avatar" />
 </p>
 
-<h1 align="center">Hi, I'm <a href="https://github.com/must-be-the-Airconditi">must-be-the-Airconditi</a> 👋</h1>
+<h1 align="center">Hi, I'm <a href="https://must-be-the-airconditi.github.io/">must-be-the-Airconditi</a> 👋</h1>
 
 <p align="center">
   <code>print("Hello, World!")</code>
